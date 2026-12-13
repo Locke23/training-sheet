@@ -104,7 +104,7 @@ function swapUI(it: Item, open: boolean) {
   const base = EXS[it.base];
   $('#swap').innerHTML = `<button id="swapbtn" aria-expanded="${open}">Trocar exercício (${alts.length} opções) ${open ? '▴' : '▾'}</button>` + (open ? `<div class="alts">${
     alts.map(x => `<button data-x="${x.id}">${x.n}${x.id === it.base ? ' · original' : ''}</button>`).join('')}</div>
-    <small>${GROUPS[E.g]}. A troca vale pra ${P.dayNames[st.d].toLowerCase()} em todas as semanas.${it.id !== it.base ? ` Original: ${base.n}.` : ''}</small>` : '');
+    <small>${GROUPS[E.g]}. A troca vale às ${['segundas', 'terças', 'quartas', 'quintas', 'sextas', 'sábados', 'domingos'][st.d]} em todas as semanas.${it.id !== it.base ? ` Original: ${base.n}.` : ''}</small>` : '');
 }
 function musUI() {
   const E = cur ? EXS[cur.id] : null; if (!E) return; const [p, s, note] = E.m;
