@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Guia de execução</title>
+<meta name="claude:search" content="Guia de treino e alimentação: calendário em ciclos de 4 semanas mais semana leve, com animações 3D de cerca de 50 exercícios mostrando execução, trajetória e esforço dos músculos, troca de exercícios por alternativas do mesmo grupo e uma aba de cardápio com ilustrações dos pratos, macros e passo a passo de preparo.">
+<meta name="theme-color" content="#f2f0eb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121315" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Treino"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>@font-face{font-family:"Barlow";font-weight:400;font-display:swap;src:url(./fonts/barlow-latin-400-normal.woff2) format("woff2")}@font-face{font-family:"Barlow";font-weight:500;font-display:swap;src:url(./fonts/barlow-latin-500-normal.woff2) format("woff2")}@font-face{font-family:"Barlow";font-weight:600;font-display:swap;src:url(./fonts/barlow-latin-600-normal.woff2) format("woff2")}@font-face{font-family:"Barlow Condensed";font-weight:600;font-display:swap;src:url(./fonts/barlow-condensed-latin-600-normal.woff2) format("woff2")}@font-face{font-family:"Barlow Condensed";font-weight:700;font-display:swap;src:url(./fonts/barlow-condensed-latin-700-normal.woff2) format("woff2")}html{-webkit-text-size-adjust:100%}body{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);-webkit-tap-highlight-color:transparent}</style>
+  <script type="module" crossorigin src="./assets/index-CEgY_NGP.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DjhM6zvf.css">
+<link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
+<body>
+<header class="band top"><div class="wrap">
+<nav class="tabs" id="tabs" role="tablist" aria-label="Seção"><button role="tab" data-tab="treino">Execução</button><button role="tab" data-tab="comida">Alimentação</button></nav>
+<h1 id="h1">Guia de execução</h1>
+<p class="sub" id="sub"></p>
+<div class="cyc"><button id="cprev" aria-label="Ciclo anterior">‹</button><b id="clabel"></b><button id="cnext" aria-label="Próximo ciclo">›</button><button id="today">Hoje</button><label class="start">Início do plano <input type="date" id="start"></label></div>
+<div class="weeks" id="weeks" role="group" aria-label="Semana"></div>
+<div class="days" id="days" role="group" aria-label="Dia"></div>
+</div></header>
+
+<main class="band" id="treino" style="padding-top:0"><div class="wrap main">
+<section class="viewer">
+<div class="fig" id="fig" aria-label="Animação 3D do exercício"><span class="pill" id="phase">Carregando 3D…</span><span class="hint">arraste pra girar</span><span class="key" id="key"><span>Leve</span><i></i><span>Esforço máximo</span></span></div>
+<div class="ctrl">
+<button id="play" aria-pressed="false">Pausar</button>
+<button id="slow" aria-pressed="false">Câmera lenta</button>
+<button id="mtog" aria-pressed="true">Músculos</button>
+<span class="sp"></span>
+<button data-v="lado">Lado</button><button data-v="frente">Frente</button><button data-v="tres">3/4</button>
+</div>
+<div class="info"><h2 id="exn"></h2><p class="rx" id="exrx"></p><div class="swap" id="swap"></div><dl class="mus" id="mus"></dl><ol id="cues"></ol><p class="note" id="exnote"></p></div>
+</section>
+<aside class="side">
+<div class="dayhead" id="dayhead"></div>
+<div class="list" id="list"></div>
+<p class="foot">Kcal de cardio são estimativas líquidas pra ~81 kg. As animações mostram a forma do movimento, não a carga.</p>
+</aside>
+</div></main>
+<section class="band" id="food" style="padding-top:4px" hidden><div class="wrap">
+<div class="fsum" id="fsum"></div>
+<div class="meals" id="meals"></div>
+<p class="foot" style="margin-top:14px">Macros calculados com valores de tabela pra alimentos prontos (aproximados). As imagens são ilustrações da montagem do prato, não fotos.</p>
+</div></section>
+<div class="sheet" id="sheet" hidden><div class="panel" role="dialog" aria-modal="true" aria-label="Modo preparo"><button class="x" id="shclose" aria-label="Fechar">✕</button><div id="shbody"></div></div></div>
+
+</body>
+</html>
