@@ -1,5 +1,5 @@
 // Cache offline: troque a versão sempre que atualizar algum arquivo.
-const VERSION = 'treino-v2';
+const VERSION = 'treino-v3';
 const ASSETS = [
   './', 'index.html', 'three.min.js', 'manifest.webmanifest',
   'apple-touch-icon.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png',
