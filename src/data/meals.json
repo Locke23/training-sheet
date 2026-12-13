@@ -1,0 +1,1235 @@
+{
+ "FD": {
+  "frango": [
+   159,
+   32,
+   0,
+   2.5
+  ],
+  "patinho": [
+   219,
+   35.9,
+   0,
+   7.3
+  ],
+  "tilapia": [
+   128,
+   26,
+   0,
+   2.7
+  ],
+  "sobrecoxa": [
+   200,
+   26,
+   0,
+   10
+  ],
+  "arroz": [
+   128,
+   2.5,
+   28.1,
+   0.2
+  ],
+  "feijao": [
+   76,
+   4.8,
+   13.6,
+   0.5
+  ],
+  "batata": [
+   77,
+   0.6,
+   18.4,
+   0.1
+  ],
+  "mandioca": [
+   125,
+   0.6,
+   30.1,
+   0.3
+  ],
+  "legumes": [
+   30,
+   1.5,
+   5,
+   0.3
+  ],
+  "salada": [
+   15,
+   1,
+   2.5,
+   0.2
+  ],
+  "azeite": [
+   884,
+   0,
+   0,
+   100
+  ],
+  "ovo": [
+   144,
+   12.6,
+   0.8,
+   9.6
+  ],
+  "clara": [
+   52,
+   10.9,
+   0.6,
+   0.1
+  ],
+  "pao": [
+   300,
+   8,
+   58,
+   3.1
+  ],
+  "paoint": [
+   248,
+   10,
+   42,
+   3.4
+  ],
+  "mamao": [
+   40,
+   0.5,
+   10.4,
+   0.1
+  ],
+  "banana": [
+   98,
+   1.3,
+   26,
+   0.1
+  ],
+  "aveia": [
+   394,
+   13.9,
+   66.6,
+   8.5
+  ],
+  "iogurte": [
+   63,
+   9.4,
+   3.8,
+   0.2
+  ],
+  "tortilha": [
+   300,
+   8.7,
+   50,
+   7.5
+  ],
+  "maca": [
+   56,
+   0.3,
+   15,
+   0.2
+  ],
+  "atum": [
+   110,
+   25,
+   0,
+   1
+  ],
+  "goma": [
+   358,
+   0,
+   88,
+   0
+  ],
+  "mostarda": [
+   60,
+   4,
+   5,
+   3
+  ]
+ },
+ "DI": {
+  "A1": {
+   "n": "Bowl de frango, arroz, feijão e legumes",
+   "c": "pote",
+   "batch": 1,
+   "yt": "frango grelhado em cubos marmita fit",
+   "ing": [
+    [
+     "frango",
+     150,
+     "Peito de frango grelhado",
+     "≈ 200 g cru"
+    ],
+    [
+     "arroz",
+     130,
+     "Arroz branco cozido",
+     "≈ 50 g cru"
+    ],
+    [
+     "feijao",
+     100,
+     "Feijão carioca cozido",
+     "≈ 40 g cru"
+    ],
+    [
+     "legumes",
+     120,
+     "Cenoura, abobrinha e vagem",
+     "no vapor"
+    ],
+    [
+     "azeite",
+     5,
+     "Azeite",
+     "1 col. (chá)"
+    ]
+   ],
+   "ex": "Limão, alho, páprica e sal pro frango.",
+   "art": [
+    [
+     "arroz",
+     9,
+     9,
+     39,
+     28
+    ],
+    [
+     "feijao",
+     9,
+     40,
+     39,
+     26
+    ],
+    [
+     "frango",
+     51,
+     9,
+     40,
+     30
+    ],
+    [
+     "legumes",
+     51,
+     42,
+     40,
+     24
+    ]
+   ],
+   "st": [
+    [
+     "Corte o frango em cubos de 2 cm e tempere com limão, alho amassado, páprica e sal. Deixe 15 min.",
+     [
+      "frango"
+     ],
+     15
+    ],
+    [
+     "Frigideira antiaderente bem quente: grelhe em levas pequenas, 3–4 min de cada lado, sem mexer o tempo todo.",
+     [
+      "frango"
+     ],
+     8
+    ],
+    [
+     "Arroz: 1 xícara de arroz pra 2 de água fervente, fogo baixo e tampado.",
+     [
+      "arroz"
+     ],
+     18
+    ],
+    [
+     "Feijão de molho na véspera. Na pressão por 25 min depois de pegar pressão.",
+     [
+      "feijao"
+     ],
+     25
+    ],
+    [
+     "Legumes no vapor por 5–7 min e depois direto na água gelada, pra não ficarem moles ao reaquecer.",
+     [
+      "legumes"
+     ],
+     6
+    ],
+    [
+     "Monte na balança: arroz no fundo, feijão de um lado, frango e legumes por cima. Regue com o azeite.",
+     [
+      "arroz",
+      "feijao",
+      "frango",
+      "legumes"
+     ]
+    ],
+    [
+     "Esfrie 30 min destampado, tampe e etiquete. Seg a qua na geladeira, qui a dom no freezer.",
+     [
+      "arroz",
+      "feijao",
+      "frango",
+      "legumes"
+     ]
+    ]
+   ],
+   "tip": "O feijão por baixo deixa o frango úmido quando esquenta."
+  },
+  "A2": {
+   "n": "Mexidão de patinho com arroz e feijão",
+   "c": "pote",
+   "batch": 1,
+   "yt": "carne moída patinho com legumes marmita fit",
+   "ing": [
+    [
+     "patinho",
+     130,
+     "Patinho moído refogado",
+     "≈ 180 g cru"
+    ],
+    [
+     "arroz",
+     130,
+     "Arroz branco cozido",
+     "≈ 50 g cru"
+    ],
+    [
+     "feijao",
+     100,
+     "Feijão carioca cozido",
+     "≈ 40 g cru"
+    ],
+    [
+     "legumes",
+     120,
+     "Legumes em cubinhos",
+     "cenoura e abobrinha"
+    ]
+   ],
+   "ex": "Cebola, alho, tomate picado e cheiro-verde. Sem azeite: a carne já tem gordura.",
+   "art": [
+    [
+     "arroz",
+     9,
+     9,
+     39,
+     28
+    ],
+    [
+     "feijao",
+     9,
+     40,
+     39,
+     26
+    ],
+    [
+     "patinho",
+     51,
+     9,
+     40,
+     32
+    ],
+    [
+     "legumes",
+     51,
+     44,
+     40,
+     22
+    ]
+   ],
+   "st": [
+    [
+     "Refogue cebola e alho com um spray de óleo. Junte o patinho e deixe dourar 3 min sem mexer.",
+     [
+      "patinho"
+     ],
+     10
+    ],
+    [
+     "Solte a carne, junte o tomate picado e os legumes em cubinhos. Tampe por 8 min.",
+     [
+      "patinho",
+      "legumes"
+     ],
+     8
+    ],
+    [
+     "Finalize com cheiro-verde e acerte o sal.",
+     [
+      "patinho",
+      "legumes"
+     ]
+    ],
+    [
+     "Use o arroz e o feijão da mesma leva da semana.",
+     [
+      "arroz",
+      "feijao"
+     ]
+    ],
+    [
+     "Monte em camadas: arroz, feijão, carne e legumes. Na hora de comer, misture tudo.",
+     [
+      "arroz",
+      "feijao",
+      "patinho",
+      "legumes"
+     ]
+    ],
+    [
+     "Esfrie 30 min destampado, tampe e etiquete. Seg a qua na geladeira, qui a dom no freezer.",
+     [
+      "arroz",
+      "feijao",
+      "patinho",
+      "legumes"
+     ]
+    ]
+   ],
+   "tip": "A carne moída é a proteína mais fácil de reaquecer: não resseca."
+  },
+  "J1": {
+   "n": "Tilápia com limão, batata-doce e legumes",
+   "c": "pote",
+   "batch": 1,
+   "yt": "tilápia assada com limão no forno",
+   "ing": [
+    [
+     "tilapia",
+     180,
+     "Filé de tilápia assado",
+     "≈ 250 g cru"
+    ],
+    [
+     "batata",
+     200,
+     "Batata-doce assada",
+     "≈ 210 g crua"
+    ],
+    [
+     "legumes",
+     200,
+     "Brócolis e cenoura",
+     "no vapor"
+    ],
+    [
+     "azeite",
+     5,
+     "Azeite",
+     "1 col. (chá)"
+    ]
+   ],
+   "ex": "Limão, alho, sal, pimenta e páprica.",
+   "art": [
+    [
+     "batata",
+     9,
+     9,
+     39,
+     57
+    ],
+    [
+     "tilapia",
+     51,
+     9,
+     40,
+     31
+    ],
+    [
+     "legumes",
+     51,
+     43,
+     40,
+     23
+    ]
+   ],
+   "st": [
+    [
+     "Forno a 200 °C. Batata-doce em cubos com sal e páprica na assadeira, por 35 min.",
+     [
+      "batata"
+     ],
+     35
+    ],
+    [
+     "Tempere a tilápia com limão, alho, sal e pimenta. Deixe 10 min.",
+     [
+      "tilapia"
+     ],
+     10
+    ],
+    [
+     "Asse a tilápia numa assadeira untada por 15–18 min, até lascar fácil com o garfo.",
+     [
+      "tilapia"
+     ],
+     16
+    ],
+    [
+     "Brócolis e cenoura no vapor por 5–7 min, depois na água gelada.",
+     [
+      "legumes"
+     ],
+     6
+    ],
+    [
+     "Monte: batata de um lado, peixe e legumes do outro. Azeite por cima.",
+     [
+      "batata",
+      "tilapia",
+      "legumes"
+     ]
+    ],
+    [
+     "Esfrie 30 min destampado, tampe e etiquete. Seg a qua na geladeira, qui a dom no freezer.",
+     [
+      "batata",
+      "tilapia",
+      "legumes"
+     ]
+    ]
+   ],
+   "tip": "Esprema meio limão por cima na hora de comer: o peixe reaquecido fica bem melhor."
+  },
+  "J2": {
+   "n": "Sobrecoxa com mostarda, mandioca e salada",
+   "c": "pote",
+   "batch": 1,
+   "yt": "sobrecoxa sem pele assada com mostarda",
+   "ing": [
+    [
+     "sobrecoxa",
+     150,
+     "Sobrecoxa sem pele assada",
+     "≈ 220 g crua"
+    ],
+    [
+     "mandioca",
+     150,
+     "Mandioca cozida",
+     "≈ 150 g crua"
+    ],
+    [
+     "salada",
+     100,
+     "Folhas e tomate",
+     "pote separado"
+    ],
+    [
+     "azeite",
+     3,
+     "Azeite",
+     "fio na salada"
+    ]
+   ],
+   "ex": "1 col. (sopa) de mostarda, alho, limão, páprica e sal.",
+   "art": [
+    [
+     "mandioca",
+     9,
+     9,
+     39,
+     57
+    ],
+    [
+     "sobrecoxa",
+     51,
+     9,
+     40,
+     31
+    ],
+    [
+     "salada",
+     51,
+     43,
+     40,
+     23
+    ]
+   ],
+   "st": [
+    [
+     "Misture mostarda, alho, limão, páprica e sal. Espalhe na sobrecoxa sem pele.",
+     [
+      "sobrecoxa"
+     ]
+    ],
+    [
+     "Forno a 200 °C por 30–35 min, virando na metade.",
+     [
+      "sobrecoxa"
+     ],
+     32
+    ],
+    [
+     "Mandioca descascada na pressão: 12–15 min depois de pegar pressão.",
+     [
+      "mandioca"
+     ],
+     13
+    ],
+    [
+     "A salada vai num potinho separado: ela não reaquece.",
+     [
+      "salada"
+     ]
+    ],
+    [
+     "Monte: mandioca de um lado, sobrecoxa do outro.",
+     [
+      "mandioca",
+      "sobrecoxa",
+      "salada"
+     ]
+    ],
+    [
+     "Esfrie 30 min destampado, tampe e etiquete. Seg a qua na geladeira, qui a dom no freezer.",
+     [
+      "mandioca",
+      "sobrecoxa",
+      "salada"
+     ]
+    ]
+   ],
+   "tip": "Tire a pele antes de temperar: é ali que está a maior parte da gordura."
+  },
+  "J3": {
+   "n": "Omelete de legumes com arroz",
+   "c": "prato",
+   "yt": "omelete de legumes fofinha",
+   "ing": [
+    [
+     "ovo",
+     150,
+     "Ovos",
+     "3 unidades"
+    ],
+    [
+     "clara",
+     66,
+     "Claras",
+     "2 unidades"
+    ],
+    [
+     "legumes",
+     100,
+     "Legumes picados",
+     "tomate, cebola, abobrinha"
+    ],
+    [
+     "arroz",
+     100,
+     "Arroz branco cozido",
+     "da leva da semana"
+    ],
+    [
+     "azeite",
+     3,
+     "Azeite",
+     "pra frigideira"
+    ]
+   ],
+   "ex": "Sal, pimenta e orégano.",
+   "art": [
+    [
+     "omelete",
+     14,
+     16,
+     46,
+     40
+    ],
+    [
+     "arroz",
+     60,
+     22,
+     27,
+     28
+    ]
+   ],
+   "st": [
+    [
+     "Bata os ovos e as claras com sal, pimenta e orégano.",
+     [
+      "omelete"
+     ]
+    ],
+    [
+     "Refogue os legumes picados no azeite por 3 min.",
+     [
+      "omelete"
+     ],
+     3
+    ],
+    [
+     "Despeje os ovos, fogo baixo e tampado por 4 min.",
+     [
+      "omelete"
+     ],
+     4
+    ],
+    [
+     "Dobre ao meio e sirva com o arroz.",
+     [
+      "omelete",
+      "arroz"
+     ]
+    ]
+   ],
+   "tip": "Fogo baixo e tampa: fica fofinho sem precisar virar."
+  },
+  "C1": {
+   "n": "Ovos mexidos, pão francês e mamão",
+   "c": "prato",
+   "yt": "ovos mexidos cremosos frigideira",
+   "ing": [
+    [
+     "ovo",
+     150,
+     "Ovos",
+     "3 unidades"
+    ],
+    [
+     "pao",
+     50,
+     "Pão francês",
+     "1 unidade"
+    ],
+    [
+     "mamao",
+     150,
+     "Mamão papaia",
+     "meio pequeno"
+    ]
+   ],
+   "ex": "Sal e cebolinha.",
+   "art": [
+    [
+     "ovos",
+     18,
+     16,
+     36,
+     28
+    ],
+    [
+     "pao",
+     52,
+     12,
+     30,
+     22
+    ],
+    [
+     "mamao",
+     34,
+     44,
+     40,
+     22
+    ]
+   ],
+   "st": [
+    [
+     "Bata os ovos com uma pitada de sal.",
+     [
+      "ovos"
+     ]
+    ],
+    [
+     "Frigideira antiaderente em fogo baixo. Mexa devagar por 2–3 min e tire ainda cremoso.",
+     [
+      "ovos"
+     ],
+     3
+    ],
+    [
+     "Pão na chapa ou na torradeira, sem manteiga.",
+     [
+      "pao"
+     ]
+    ],
+    [
+     "Mamão cortado em fatias.",
+     [
+      "ovos",
+      "pao",
+      "mamao"
+     ]
+    ]
+   ],
+   "tip": "Tirar do fogo ainda úmido: o ovo termina de cozinhar no prato."
+  },
+  "C2": {
+   "n": "Panqueca de banana e aveia + iogurte",
+   "c": "prato",
+   "yt": "panqueca de banana e aveia 3 ingredientes",
+   "ing": [
+    [
+     "banana",
+     100,
+     "Banana bem madura",
+     "1 unidade"
+    ],
+    [
+     "ovo",
+     100,
+     "Ovos",
+     "2 unidades"
+    ],
+    [
+     "aveia",
+     30,
+     "Aveia em flocos",
+     "3 col. (sopa)"
+    ],
+    [
+     "iogurte",
+     160,
+     "Iogurte proteico",
+     "1 pote (~15 g de proteína)"
+    ]
+   ],
+   "ex": "Canela a gosto.",
+   "art": [
+    [
+     "panqueca",
+     14,
+     14,
+     44,
+     46
+    ],
+    [
+     "iogurte",
+     62,
+     20,
+     26,
+     30
+    ]
+   ],
+   "st": [
+    [
+     "Amasse a banana e misture com os ovos, a aveia e a canela.",
+     [
+      "panqueca"
+     ]
+    ],
+    [
+     "Frigideira antiaderente em fogo baixo: 3 discos de uns 10 cm.",
+     [
+      "panqueca"
+     ]
+    ],
+    [
+     "2 min de cada lado, até dourar.",
+     [
+      "panqueca"
+     ],
+     4
+    ],
+    [
+     "Sirva com o iogurte. Dá pra fazer 3 porções no domingo: duram 3 dias na geladeira.",
+     [
+      "panqueca",
+      "iogurte"
+     ]
+    ]
+   ],
+   "tip": "Dobrada ao meio, cabe num saquinho pra comer no caminho do escritório."
+  },
+  "C3": {
+   "n": "Tapioca de frango com ovo + banana",
+   "c": "prato",
+   "yt": "tapioca recheada com frango",
+   "ing": [
+    [
+     "goma",
+     40,
+     "Goma de tapioca",
+     "2 col. (sopa) cheias"
+    ],
+    [
+     "frango",
+     60,
+     "Frango desfiado",
+     "do pote da semana"
+    ],
+    [
+     "ovo",
+     50,
+     "Ovo",
+     "1 unidade"
+    ],
+    [
+     "banana",
+     100,
+     "Banana",
+     "1 unidade"
+    ]
+   ],
+   "ex": "Sal e orégano.",
+   "art": [
+    [
+     "tapioca",
+     12,
+     18,
+     50,
+     38
+    ],
+    [
+     "banana",
+     62,
+     24,
+     28,
+     26
+    ]
+   ],
+   "st": [
+    [
+     "Peneire a goma na frigideira fria e espalhe por igual.",
+     [
+      "tapioca"
+     ]
+    ],
+    [
+     "Fogo médio por 1–2 min, até soltar inteira.",
+     [
+      "tapioca"
+     ],
+     2
+    ],
+    [
+     "Recheie com o ovo mexido e o frango desfiado. Dobre.",
+     [
+      "tapioca"
+     ]
+    ],
+    [
+     "Sirva com a banana.",
+     [
+      "tapioca",
+      "banana"
+     ]
+    ]
+   ],
+   "tip": "Se a goma estiver seca e não grudar, borrife um pouco de água antes de peneirar."
+  },
+  "L1": {
+   "n": "Iogurte proteico com banana",
+   "c": "tabua",
+   "yt": "iogurte com banana e canela",
+   "ing": [
+    [
+     "iogurte",
+     160,
+     "Iogurte proteico",
+     "1 pote"
+    ],
+    [
+     "banana",
+     100,
+     "Banana",
+     "1 unidade"
+    ]
+   ],
+   "ex": "Canela opcional.",
+   "art": [
+    [
+     "iogurte",
+     22,
+     14,
+     36,
+     40
+    ],
+    [
+     "banana",
+     58,
+     28,
+     30,
+     24
+    ]
+   ],
+   "st": [
+    [
+     "Pique a banana dentro do iogurte.",
+     [
+      "iogurte",
+      "banana"
+     ]
+    ],
+    [
+     "Canela por cima, se quiser.",
+     [
+      "iogurte",
+      "banana"
+     ]
+    ]
+   ],
+   "tip": "Procure iogurte com pelo menos 12–15 g de proteína por pote."
+  },
+  "L2": {
+   "n": "2 ovos cozidos + maçã",
+   "c": "tabua",
+   "yt": "ovo cozido ponto certo",
+   "ing": [
+    [
+     "ovo",
+     100,
+     "Ovos cozidos",
+     "2 unidades"
+    ],
+    [
+     "maca",
+     150,
+     "Maçã",
+     "1 média"
+    ]
+   ],
+   "ex": "Sal.",
+   "art": [
+    [
+     "ovoscoz",
+     14,
+     18,
+     40,
+     34
+    ],
+    [
+     "maca",
+     58,
+     22,
+     28,
+     30
+    ]
+   ],
+   "st": [
+    [
+     "Ovos em água fervendo por 10 min.",
+     [
+      "ovoscoz"
+     ],
+     10
+    ],
+    [
+     "Direto na água gelada e descasque.",
+     [
+      "ovoscoz"
+     ]
+    ],
+    [
+     "Leve com a maçã.",
+     [
+      "ovoscoz",
+      "maca"
+     ]
+    ]
+   ],
+   "tip": "Cozinhe 6 no domingo: com casca, duram 4 dias na geladeira."
+  },
+  "LT1": {
+   "n": "Wrap de frango com mostarda",
+   "c": "tabua",
+   "yt": "wrap de frango fit rap10",
+   "ing": [
+    [
+     "tortilha",
+     40,
+     "Tortilha integral",
+     "1 unidade"
+    ],
+    [
+     "frango",
+     90,
+     "Frango desfiado",
+     "do pote da semana"
+    ],
+    [
+     "salada",
+     40,
+     "Alface, rúcula e tomate",
+     ""
+    ],
+    [
+     "mostarda",
+     5,
+     "Mostarda",
+     "1 col. (chá)"
+    ]
+   ],
+   "ex": "Limão, sal e pimenta.",
+   "art": [
+    [
+     "wrap",
+     16,
+     18,
+     66,
+     38
+    ]
+   ],
+   "st": [
+    [
+     "Na noite anterior, misture o frango com a mostarda e o limão.",
+     [
+      "wrap"
+     ]
+    ],
+    [
+     "Espalhe na tortilha e cubra com as folhas e o tomate.",
+     [
+      "wrap"
+     ]
+    ],
+    [
+     "Enrole bem apertado e embrulhe em papel-alumínio.",
+     [
+      "wrap"
+     ]
+    ]
+   ],
+   "tip": "O papel-alumínio vira guardanapo: dá pra comer sem sujar a mão."
+  },
+  "LT2": {
+   "n": "Sanduíche de atum",
+   "c": "tabua",
+   "yt": "sanduíche natural de atum",
+   "ing": [
+    [
+     "paoint",
+     50,
+     "Pão integral",
+     "2 fatias"
+    ],
+    [
+     "atum",
+     100,
+     "Atum em água, escorrido",
+     "1 lata"
+    ],
+    [
+     "salada",
+     40,
+     "Folhas e tomate",
+     ""
+    ],
+    [
+     "mostarda",
+     5,
+     "Mostarda",
+     "1 col. (chá)"
+    ]
+   ],
+   "ex": "Limão e cebola roxa picada.",
+   "art": [
+    [
+     "sanduiche",
+     20,
+     12,
+     58,
+     50
+    ]
+   ],
+   "st": [
+    [
+     "Misture o atum com mostarda, limão e cebola roxa picada.",
+     [
+      "sanduiche"
+     ]
+    ],
+    [
+     "Monte no pão integral com as folhas e o tomate.",
+     [
+      "sanduiche"
+     ]
+    ],
+    [
+     "Corte na diagonal e embrulhe.",
+     [
+      "sanduiche"
+     ]
+    ]
+   ],
+   "tip": "O tomate vai entre as folhas, pra não molhar o pão."
+  },
+  "LIVRE": {
+   "n": "Refeição livre",
+   "c": "prato",
+   "free": 1,
+   "est": [
+    800,
+    35,
+    85,
+    32
+   ],
+   "art": [
+    [
+     "livre",
+     20,
+     14,
+     60,
+     46
+    ]
+   ],
+   "rules": [
+    "É uma refeição, não o dia inteiro.",
+    "Comece pela proteína e pela salada: você come menos do resto.",
+    "Álcool: no máximo 2 doses. Ele trava a queima de gordura e abre o apetite.",
+    "No dia seguinte, volte ao plano normal sem compensar."
+   ]
+  }
+ },
+ "MEALS": [
+  "Café da manhã",
+  "Lanche da manhã",
+  "Almoço",
+  "Lanche da tarde",
+  "Jantar"
+ ],
+ "MENU": [
+  [
+   "C2",
+   "L1",
+   "A1",
+   "LT1",
+   "J1"
+  ],
+  [
+   "C2",
+   "L2",
+   "A2",
+   "LT2",
+   "J2"
+  ],
+  [
+   "C1",
+   "L1",
+   "A1",
+   "LT1",
+   "J1"
+  ],
+  [
+   "C1",
+   "L2",
+   "A2",
+   "LT1",
+   "J2"
+  ],
+  [
+   "C1",
+   "L1",
+   "A1",
+   "LT2",
+   "J1"
+  ],
+  [
+   "C3",
+   "L1",
+   "A2",
+   "LT1",
+   "LIVRE"
+  ],
+  [
+   "C3",
+   "L2",
+   "A1",
+   "LT2",
+   "J3"
+  ]
+ ],
+ "FNOTES": {
+  "2026-12-24": "Ceia de Natal: metade do prato de salada, 1 palma de proteína (peru, lombo) e 1 porção de carbo. Sobremesa pequena.",
+  "2026-12-25": "Natal: almoço livre no lugar da marmita. O jantar volta ao plano.",
+  "2026-12-31": "Réveillon: mesma regra da ceia. Álcool no máximo 2 doses.",
+  "2027-01-01": "Ano Novo: almoço livre. O jantar volta ao plano."
+ }
+}

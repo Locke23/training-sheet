@@ -1,0 +1,214 @@
+{
+ "start": "2026-12-14",
+ "dayNames": [
+  "Seg",
+  "Ter",
+  "Qua",
+  "Qui",
+  "Sex",
+  "Sáb",
+  "Dom"
+ ],
+ "weeks": [
+  {
+   "tag": "",
+   "note": "Começo de ciclo: carga de trabalho normal, parando 1–2 reps antes da falha.",
+   "steps": 8,
+   "incl": 6,
+   "min": 30,
+   "kq": 234,
+   "bk": 15,
+   "kb": 90,
+   "ks": 150,
+   "sat": {
+    "t": "esteira",
+    "incl": 6,
+    "min": 30,
+    "k": 234
+   },
+   "dom": {
+    "incl": 6,
+    "min": 40,
+    "k": 312
+   },
+   "noteFirst": "Semana de retorno: uns 70% da carga, parando 3–4 reps antes da falha.",
+   "tagFirst": "Retorno"
+  },
+  {
+   "tag": "",
+   "note": "Carga normal de volta.",
+   "steps": 9,
+   "incl": 9,
+   "min": 35,
+   "kq": 340,
+   "bk": 20,
+   "kb": 120,
+   "ks": 180,
+   "sat": {
+    "t": "hiit",
+    "x": 8,
+    "min": 16,
+    "k": 160
+   },
+   "dom": {
+    "incl": 9,
+    "min": 45,
+    "k": 437
+   }
+  },
+  {
+   "tag": "",
+   "note": "Cardio mais longo nos dias de academia.",
+   "steps": 10,
+   "incl": 9,
+   "min": 40,
+   "kq": 388,
+   "bk": 20,
+   "kb": 120,
+   "ks": 200,
+   "sat": {
+    "t": "hiit",
+    "x": 10,
+    "min": 20,
+    "k": 200
+   },
+   "dom": {
+    "incl": 9,
+    "alt": 1,
+    "min": 50,
+    "k": 540
+   }
+  },
+  {
+   "tag": "",
+   "note": "Inclinação 12 na esteira.",
+   "steps": 10,
+   "incl": 12,
+   "min": 35,
+   "kq": 413,
+   "bk": 20,
+   "kb": 120,
+   "ks": 200,
+   "sat": {
+    "t": "hiit",
+    "x": 10,
+    "min": 20,
+    "k": 200
+   },
+   "dom": {
+    "incl": 12,
+    "min": 50,
+    "k": 590
+   }
+  },
+  {
+   "tag": "Leve",
+   "deload": true,
+   "note": "Semana leve (deload): 2 séries a menos por exercício e ~60% da carga. Serve pra recuperar antes do próximo ciclo.",
+   "steps": 8,
+   "incl": 6,
+   "min": 30,
+   "kq": 234,
+   "bk": 15,
+   "kb": 90,
+   "ks": 150,
+   "sat": {
+    "t": "esteira",
+    "incl": 6,
+    "min": 30,
+    "k": 234
+   },
+   "dom": {
+    "incl": 6,
+    "min": 40,
+    "k": 312
+   }
+  }
+ ],
+ "notes": {
+  "2026-12-24": "Véspera de Natal: se não der, passe pro domingo.",
+  "2026-12-25": "Natal: se a academia fechar, faça 40 min de caminhada.",
+  "2026-12-31": "Réveillon: treine cedo.",
+  "2027-01-01": "Ano Novo: se a academia fechar, faça 40 min de caminhada.",
+  "2027-01-10": "Refaça a bioimpedância nesta semana (em jejum, mesmo horário)."
+ },
+ "days": [
+  {
+   "t": "Presencial",
+   "s": "Sem academia",
+   "g": "cardio",
+   "items": [],
+   "cardio": "walk",
+   "note": "Dia de escritório: o objetivo é bater os passos."
+  },
+  {
+   "t": "Presencial",
+   "s": "Sem academia",
+   "g": "cardio",
+   "items": [],
+   "cardio": "walk",
+   "note": "Dia de escritório: o objetivo é bater os passos."
+  },
+  {
+   "t": "Push",
+   "s": "Peito, ombro, tríceps",
+   "g": "push",
+   "items": [
+    "supino",
+    "inclinado",
+    "desenv",
+    "lateral",
+    "triceps",
+    "mergulho"
+   ],
+   "cardio": "tread"
+  },
+  {
+   "t": "Pull",
+   "s": "Costas, bíceps",
+   "g": "pull",
+   "items": [
+    "puxada",
+    "apoiada",
+    "facepull",
+    "rosca"
+   ],
+   "cardio": "tread"
+  },
+  {
+   "t": "Pernas",
+   "s": "Pernas + core",
+   "g": "legs",
+   "items": [
+    "agacha",
+    "stiff",
+    "afundo",
+    "extensora",
+    "pantu",
+    "prancha"
+   ],
+   "cardio": "bike"
+  },
+  {
+   "t": "Full body",
+   "tFirst": "Full body leve",
+   "s": "+ HIIT",
+   "sFirst": "+ esteira",
+   "g": "full",
+   "items": [
+    "terra",
+    "inclinado",
+    "uni",
+    "swing"
+   ],
+   "cardio": "sat"
+  },
+  {
+   "t": "Cardio longo",
+   "s": "Sem musculação",
+   "g": "cardio",
+   "items": [],
+   "cardio": "dom"
+  }
+ ]
+}
